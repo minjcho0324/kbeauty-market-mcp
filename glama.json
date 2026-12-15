@@ -1,0 +1,8 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["minjcho0324"],
+  "name": "kbeauty-market-mcp",
+  "description": "Korean market data as MCP tools: K-beauty cross-border margin gap (Hwahae + 5 global stores), Japan @cosme rankings, and Korea Pulse (KOSPI, kimchi premium, Naver shopping trends).",
+  "repository": "https://github.com/minjcho0324/kbeauty-market-mcp",
+  "license": "MIT"
+}

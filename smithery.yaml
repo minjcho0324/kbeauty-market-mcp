@@ -1,0 +1,45 @@
+name: kbeauty-market-mcp
+displayName: K-Beauty Market MCP
+description: >-
+  Korean market data for agents. K-beauty cross-border price and margin gap (Hwahae + 5 global stores),
+  Japan @cosme rankings and JPY prices, and Korea Pulse (KOSPI/KOSDAQ, USD/KRW, kimchi premium, Naver
+  DataLab shopping keyword ranks, Naver/Google autocomplete). Three Apify Actors behind one MCP server.
+version: 1.0.0
+license: MIT
+homepage: https://github.com/minjcho0324/kbeauty-market-mcp
+repository: https://github.com/minjcho0324/kbeauty-market-mcp
+keywords:
+  - k-beauty
+  - cosmetics
+  - ecommerce
+  - price-monitoring
+  - margin
+  - hwahae
+  - cosme
+  - japan
+  - korea
+  - kospi
+  - kimchi-premium
+  - mcp
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      apifyToken:
+        type: string
+        title: Apify API token
+        description: Create one at https://console.apify.com/account/integrations
+    required:
+      - apifyToken
+  commandFunction: |-
+    (config) => ({
+      command: 'npx',
+      args: [
+        '-y',
+        '@apify/actors-mcp-server',
+        '--actors',
+        'seoul_data_lab~kbeauty-margin-trend-intel,seoul_data_lab~cosme-japan-kbeauty-monitor,seoul_data_lab~korea-pulse-mcp'
+      ],
+      env: { APIFY_TOKEN: config.apifyToken }
+    })

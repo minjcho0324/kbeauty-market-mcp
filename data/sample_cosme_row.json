@@ -1,0 +1,28 @@
+{
+  "rank": 1,
+  "rankScope": "K-Beauty top ranking",
+  "brand": "Anua",
+  "productName": "PDRNヒアルロン酸100セラム / 30ml",
+  "category": "K-Beauty",
+  "sources": [
+    "kbeauty-top",
+    "cosme-ranking:skincare",
+    "cosme-ranking:serum",
+    "bestseller:skincare",
+    "bestseller:serum"
+  ],
+  "priceJpy": 2970,
+  "priceKrw": 24324,
+  "rating": 5.2,
+  "reviewCount": 14347,
+  "bestCosmeAward": true,
+  "cosmeReviewRank": 1,
+  "capacity": "30ml",
+  "unitType": "ml",
+  "unitCount": 30,
+  "pricePerUnitJpy": 990,
+  "pricePerUnitLabel": "per 10ml",
+  "productUrl": "https://www.cosme.com/products/detail.php?product_id=357736",
+  "fxJpyKrw": 8.1899,
+  "snapshotDate": "2026-12-16"
+}

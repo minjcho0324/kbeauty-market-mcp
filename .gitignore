@@ -1,0 +1,8 @@
+node_modules/
+.env
+*.log
+.DS_Store
+hwahae_margin.json
+cosme_japan.json
+pulse.json
+hwahae_margin.csv

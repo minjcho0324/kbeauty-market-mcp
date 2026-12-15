@@ -1,0 +1,169 @@
+{
+  "name": "K-Beauty margin gap (Korea vs global shelf) → Google Sheets",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 7 * * 1"
+            }
+          ]
+        }
+      },
+      "id": "schedule",
+      "name": "Every Monday 07:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [-240, 0]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/seoul_data_lab~kbeauty-margin-trend-intel/run-sync-get-dataset-items",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "token",
+              "value": "={{ $env.APIFY_TOKEN }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"rankings\": [\"trending\", \"shopping\"],\n  \"maxProducts\": 100,\n  \"includeGlobalComparison\": true,\n  \"globalRetailers\": [\"stylekorean\", \"roseroseshop\", \"sokoglam\", \"pureseoul\", \"yeppo\"],\n  \"minMatchConfidence\": \"medium\"\n}",
+        "options": {
+          "timeout": 300000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "id": "apify-korea",
+      "name": "Apify · Hwahae + 5 global stores",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [0, 0]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Keep the products with a measured global price, biggest gap first.\nconst rows = items[0].json;\nconst matched = rows\n  .filter((r) => r.marginGapPct !== null && r.marginGapPct !== undefined)\n  .sort((a, b) => b.marginGapPct - a.marginGapPct);\n\nreturn matched.map((r) => ({\n  json: {\n    brand: r.brand,\n    product: r.productNameKr,\n    size: r.capacity,\n    korea_krw: r.krPriceKrw,\n    global_usd: r.globalPriceUsd,\n    store: r.globalRetailer,\n    margin_gap_pct: r.marginGapPct,\n    confidence: r.matchConfidence,\n    source: r.productUrl,\n    global_url: r.globalProductUrl,\n    snapshot: r.snapshotDate\n  }\n}));"
+      },
+      "id": "rank-gaps",
+      "name": "Rank by margin gap",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [240, 0]
+    },
+    {
+      "parameters": {
+        "operation": "appendOrUpdate",
+        "documentId": {
+          "__rl": true,
+          "value": "<google-sheet-id>",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "margin",
+          "mode": "name"
+        },
+        "columns": {
+          "matchingColumns": ["brand", "product", "store"],
+          "schema": [
+            { "id": "brand", "displayName": "brand", "type": "string" },
+            { "id": "product", "displayName": "product", "type": "string" },
+            { "id": "size", "displayName": "size", "type": "string" },
+            { "id": "korea_krw", "displayName": "korea_krw", "type": "number" },
+            { "id": "global_usd", "displayName": "global_usd", "type": "number" },
+            { "id": "store", "displayName": "store", "type": "string" },
+            { "id": "margin_gap_pct", "displayName": "margin_gap_pct", "type": "number" },
+            { "id": "confidence", "displayName": "confidence", "type": "string" },
+            { "id": "source", "displayName": "source", "type": "string" },
+            { "id": "global_url", "displayName": "global_url", "type": "string" },
+            { "id": "snapshot", "displayName": "snapshot", "type": "string" }
+          ]
+        },
+        "options": {}
+      },
+      "id": "sheets",
+      "name": "Google Sheets · append rows",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [480, 0]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "gap",
+              "leftValue": "={{ $json.margin_gap_pct }}",
+              "rightValue": 20,
+              "operator": {
+                "type": "number",
+                "operation": "gte"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "filter",
+      "name": "Gap ≥ 20%?",
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.2,
+      "position": [240, 220]
+    },
+    {
+      "parameters": {
+        "select": "channel",
+        "channelId": {
+          "__rl": true,
+          "value": "<slack-channel-id>",
+          "mode": "id"
+        },
+        "text": "=K-beauty gap alert: *{{ $json.brand }} {{ $json.product }}* — KRW {{ $json.korea_krw }} vs ${{ $json.global_usd }} at {{ $json.store }} ({{ $json.margin_gap_pct }}%)",
+        "otherOptions": {}
+      },
+      "id": "slack",
+      "name": "Slack · notify",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.2,
+      "position": [480, 220]
+    }
+  ],
+  "connections": {
+    "Every Monday 07:00": {
+      "main": [[{ "node": "Apify · Hwahae + 5 global stores", "type": "main", "index": 0 }]]
+    },
+    "Apify · Hwahae + 5 global stores": {
+      "main": [[{ "node": "Rank by margin gap", "type": "main", "index": 0 }]]
+    },
+    "Rank by margin gap": {
+      "main": [
+        [
+          { "node": "Google Sheets · append rows", "type": "main", "index": 0 },
+          { "node": "Gap ≥ 20%?", "type": "main", "index": 0 }
+        ]
+      ]
+    },
+    "Gap ≥ 20%?": {
+      "main": [[{ "node": "Slack · notify", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": { "executionOrder": "v1" },
+  "active": false,
+  "pinData": {}
+}
