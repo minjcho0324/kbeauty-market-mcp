@@ -1,0 +1,44 @@
+{
+  "refreshed_at": "2026-12-16T23:19:30+00:00",
+  "schedule": "Weekly - Mondays 06:00 UTC via GitHub Actions",
+  "snapshot_date": "2026-12-17",
+  "counts": {
+    "margin_total": 86,
+    "margin_matched": 15,
+    "margin_top_rows": 15,
+    "cosme_total": 94,
+    "korea_pulse_total": 85
+  },
+  "actor_runs": [
+    {
+      "actor": "seoul_data_lab~kbeauty-margin-trend-intel",
+      "runId": "O62deF0xdg3Ej1oNY",
+      "datasetId": "cQehv9vHkBdaxpH2g",
+      "status": "SUCCEEDED",
+      "startedAt": "2026-12-16T23:17:03.038Z",
+      "finishedAt": "2026-12-16T23:18:02.767Z",
+      "usageTotalUsd": 0.0007824309510125055,
+      "rows": 86
+    },
+    {
+      "actor": "seoul_data_lab~cosme-japan-kbeauty-monitor",
+      "runId": "ITrbMr80HheZx5KMO",
+      "datasetId": "dHZsFhJ4GHZAyGkzR",
+      "status": "SUCCEEDED",
+      "startedAt": "2026-12-16T23:18:04.177Z",
+      "finishedAt": "2026-12-16T23:19:01.142Z",
+      "usageTotalUsd": 0.000909992903838555,
+      "rows": 94
+    },
+    {
+      "actor": "seoul_data_lab~korea-pulse-mcp",
+      "runId": "QknfpCYPINaJ2MLfJ",
+      "datasetId": "oLd03fWk0apQFOba7",
+      "status": "SUCCEEDED",
+      "startedAt": "2026-12-16T23:19:05.172Z",
+      "finishedAt": "2026-12-16T23:19:25.769Z",
+      "usageTotalUsd": 0.0012065381758941548,
+      "rows": 85
+    }
+  ]
+}

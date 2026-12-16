@@ -3,47 +3,47 @@
     "recordType": "index",
     "ticker": "KOSPI",
     "name": "코스피",
-    "value": 5010.04,
+    "value": 5039.69,
     "change": 0,
     "changePercent": 0,
     "marketStatus": "PREOPEN",
-    "tradedAt": "2026-12-16T08:44:42+09:00",
+    "tradedAt": "2026-12-17T08:19:08+09:00",
     "source": "m.stock.naver.com",
-    "observedAt": "2026-12-16T08:44:42+09:00"
+    "observedAt": "2026-12-17T08:19:08+09:00"
   },
   {
     "recordType": "fx_rate",
     "pair": "USD/KRW",
-    "rate": 1324.770718,
+    "rate": 1340.713379,
     "source": "open.er-api.com",
-    "observedAt": "2026-12-16T08:44:42+09:00"
+    "observedAt": "2026-12-17T08:19:08+09:00"
   },
   {
     "recordType": "kimchi_premium",
     "asset": "BTC",
-    "upbitPriceKrw": 60386000,
-    "upbitChange24hPercent": -2.16612932,
-    "upbitTradeValue24hKrw": 195137343574,
-    "bithumbPriceKrw": 60367000,
-    "offshorePriceUsd": 44442.9,
+    "upbitPriceKrw": 60398000,
+    "upbitChange24hPercent": 0.26894216000000004,
+    "upbitTradeValue24hKrw": 174777838262,
+    "bithumbPriceKrw": 60414000,
+    "offshorePriceUsd": 43993.7,
     "offshoreSource": "okx",
-    "impliedKrwPrice": 58876652.54,
-    "kimchiPremiumPercent": 2.564,
-    "fxUsdKrw": 1324.770718,
+    "impliedKrwPrice": 58982942.18,
+    "kimchiPremiumPercent": 2.399,
+    "fxUsdKrw": 1340.713379,
     "source": "upbit + bithumb + okx + open.er-api.com",
-    "observedAt": "2026-12-16T08:44:43+09:00"
+    "observedAt": "2026-12-17T08:19:09+09:00"
   },
   {
     "recordType": "shopping_trend",
-    "categoryKey": "fashion_apparel",
-    "categoryName": "Fashion & apparel",
-    "categoryId": "50000000",
+    "categoryKey": "beauty",
+    "categoryName": "Beauty & cosmetics",
+    "categoryId": "50000002",
     "rank": 1,
-    "keyword": "경량패딩",
-    "periodStart": "2026-12-09",
-    "periodEnd": "2026-12-16",
+    "keyword": "ahc아이크림",
+    "periodStart": "2026-12-10",
+    "periodEnd": "2026-12-17",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-16T08:44:44+09:00"
+    "observedAt": "2026-12-17T08:19:14+09:00"
   },
   {
     "recordType": "keyword_suggestion",
@@ -52,6 +52,6 @@
     "suggestion": "선크림",
     "position": 1,
     "source": "ac.search.naver.com",
-    "observedAt": "2026-12-16T08:45:20+09:00"
+    "observedAt": "2026-12-17T08:19:22+09:00"
   }
 ]
