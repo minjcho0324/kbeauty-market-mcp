@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.minjcho0324/kbeauty-market-mcp",
+  "title": "Korean Market Data MCP",
+  "description": "K-beauty margin gaps, Japan @cosme rankings and Korea Pulse market data for AI agents.",
+  "repository": {
+    "url": "https://github.com/minjcho0324/kbeauty-market-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://kbeauty-margin.pages.dev",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=seoul_data_lab~kbeauty-margin-trend-intel,seoul_data_lab~cosme-japan-kbeauty-monitor,seoul_data_lab~korea-pulse-mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token in the form Bearer <APIFY_TOKEN> (from console.apify.com/account/integrations)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

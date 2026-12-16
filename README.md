@@ -10,6 +10,10 @@
 
 No login, no browser, no proxy, no account on the source sites. Public pages and public endpoints only.
 
+<!-- AUTO_REFRESH_START -->
+> **Data refresh:** this repository's sample rows are refreshed weekly by GitHub Actions. See [`data/refresh_status.json`](data/refresh_status.json) for the latest run.
+<!-- AUTO_REFRESH_END -->
+
 ```
 Hwahae ranking ──┐
 (rank, KRW,      ├──► marginGapPct ──┐
@@ -262,6 +266,7 @@ Chain all three in one prompt for a Korea-vs-Japan-vs-US view of the same catego
 - [`smithery.yaml`](smithery.yaml) — Smithery stdio config (`npx @apify/actors-mcp-server`, all three Actors).
 - [`Dockerfile`](Dockerfile) — container that runs the same MCP server (Glama, any container host).
 - [`glama.json`](glama.json) — maintainer manifest for Glama.
+- [`server.json`](server.json) — Official MCP Registry metadata (`io.github.minjcho0324/kbeauty-market-mcp`) for the hosted Apify MCP endpoint.
 
 ```bash
 docker build -t korean-market-mcp .
