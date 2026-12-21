@@ -3,62 +3,62 @@
     "recordType": "index",
     "ticker": "KOSPI",
     "name": "코스피",
-    "value": 5039.69,
-    "change": 0,
-    "changePercent": 0,
-    "marketStatus": "PREOPEN",
-    "tradedAt": "2026-12-17T08:19:08+09:00",
+    "value": 5290.34,
+    "change": 139.86,
+    "changePercent": 2.72,
+    "marketStatus": "CLOSE",
+    "tradedAt": "2026-12-21T20:15:00+09:00",
     "source": "m.stock.naver.com",
-    "observedAt": "2026-12-17T08:19:08+09:00"
+    "observedAt": "2026-12-21T23:12:57+09:00"
   },
   {
     "recordType": "index",
     "ticker": "KOSDAQ",
     "name": "코스닥",
-    "value": 732.52,
-    "change": 0,
-    "changePercent": 0,
-    "marketStatus": "PREOPEN",
-    "tradedAt": "2026-12-17T08:19:08+09:00",
+    "value": 759.19,
+    "change": 12.27,
+    "changePercent": 1.64,
+    "marketStatus": "CLOSE",
+    "tradedAt": "2026-12-21T20:15:00+09:00",
     "source": "m.stock.naver.com",
-    "observedAt": "2026-12-17T08:19:08+09:00"
+    "observedAt": "2026-12-21T23:12:57+09:00"
   },
   {
     "recordType": "fx_rate",
     "pair": "USD/KRW",
-    "rate": 1340.713379,
+    "rate": 1342.236277,
     "source": "open.er-api.com",
-    "observedAt": "2026-12-17T08:19:08+09:00"
+    "observedAt": "2026-12-21T23:12:57+09:00"
   },
   {
     "recordType": "kimchi_premium",
     "asset": "BTC",
-    "upbitPriceKrw": 60398000,
-    "upbitChange24hPercent": 0.26894216000000004,
-    "upbitTradeValue24hKrw": 174777838262,
-    "bithumbPriceKrw": 60414000,
-    "offshorePriceUsd": 43993.7,
+    "upbitPriceKrw": 60974000,
+    "upbitChange24hPercent": -3.3677237399999997,
+    "upbitTradeValue24hKrw": 103989262415,
+    "bithumbPriceKrw": 60990000,
+    "offshorePriceUsd": 44902.5,
     "offshoreSource": "okx",
-    "impliedKrwPrice": 58982942.18,
-    "kimchiPremiumPercent": 2.399,
-    "fxUsdKrw": 1340.713379,
+    "impliedKrwPrice": 60269764.43,
+    "kimchiPremiumPercent": 1.168,
+    "fxUsdKrw": 1342.236277,
     "source": "upbit + bithumb + okx + open.er-api.com",
-    "observedAt": "2026-12-17T08:19:09+09:00"
+    "observedAt": "2026-12-21T23:12:58+09:00"
   },
   {
     "recordType": "kimchi_premium",
     "asset": "ETH",
-    "upbitPriceKrw": 1864000,
-    "upbitChange24hPercent": -0.74547391,
-    "upbitTradeValue24hKrw": 68630031311,
-    "bithumbPriceKrw": 1864000,
-    "offshorePriceUsd": 1357.81,
+    "upbitPriceKrw": 2015000,
+    "upbitChange24hPercent": -3.6806883399999997,
+    "upbitTradeValue24hKrw": 58544330090,
+    "bithumbPriceKrw": 2015000,
+    "offshorePriceUsd": 1483.43,
     "offshoreSource": "okx",
-    "impliedKrwPrice": 1820434.03,
-    "kimchiPremiumPercent": 2.393,
-    "fxUsdKrw": 1340.713379,
+    "impliedKrwPrice": 1991113.56,
+    "kimchiPremiumPercent": 1.2,
+    "fxUsdKrw": 1342.236277,
     "source": "upbit + bithumb + okx + open.er-api.com",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:12:59+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -67,10 +67,10 @@
     "categoryId": "50000000",
     "rank": 1,
     "keyword": "경량패딩",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -78,11 +78,11 @@
     "categoryName": "Fashion & apparel",
     "categoryId": "50000000",
     "rank": 2,
-    "keyword": "퍼자켓",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "에르노패딩",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -90,11 +90,11 @@
     "categoryName": "Fashion & apparel",
     "categoryId": "50000000",
     "rank": 3,
-    "keyword": "에르노패딩",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "퍼자켓",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -103,10 +103,10 @@
     "categoryId": "50000000",
     "rank": 4,
     "keyword": "몽클레어패딩",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -115,10 +115,10 @@
     "categoryId": "50000000",
     "rank": 5,
     "keyword": "막스마라패딩",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -127,10 +127,10 @@
     "categoryId": "50000000",
     "rank": 6,
     "keyword": "하프코트",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -138,11 +138,11 @@
     "categoryName": "Fashion & apparel",
     "categoryId": "50000000",
     "rank": 7,
-    "keyword": "버버리패딩",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "무스탕",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -150,11 +150,11 @@
     "categoryName": "Fashion & apparel",
     "categoryId": "50000000",
     "rank": 8,
-    "keyword": "코트",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "니트원피스",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -162,11 +162,11 @@
     "categoryName": "Fashion & apparel",
     "categoryId": "50000000",
     "rank": 9,
-    "keyword": "무스탕",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "버버리패딩",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -174,11 +174,11 @@
     "categoryName": "Fashion & apparel",
     "categoryId": "50000000",
     "rank": 10,
-    "keyword": "패딩조끼",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "여자무스탕",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -186,11 +186,11 @@
     "categoryName": "Fashion & apparel",
     "categoryId": "50000000",
     "rank": 11,
-    "keyword": "여성하프코트",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "패딩조끼",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -198,11 +198,11 @@
     "categoryName": "Fashion & apparel",
     "categoryId": "50000000",
     "rank": 12,
-    "keyword": "니트원피스",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "에고이스트",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -210,11 +210,11 @@
     "categoryName": "Fashion & apparel",
     "categoryId": "50000000",
     "rank": 13,
-    "keyword": "올리비아로렌",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "뽀글이자켓",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -222,11 +222,11 @@
     "categoryName": "Fashion & apparel",
     "categoryId": "50000000",
     "rank": 14,
-    "keyword": "여자무스탕",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "막스마라코트",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -234,11 +234,11 @@
     "categoryName": "Fashion & apparel",
     "categoryId": "50000000",
     "rank": 15,
-    "keyword": "롱코트",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "여성하프코트",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -246,11 +246,11 @@
     "categoryName": "Fashion & apparel",
     "categoryId": "50000000",
     "rank": 16,
-    "keyword": "막스마라코트",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "원피스",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -258,11 +258,11 @@
     "categoryName": "Fashion & apparel",
     "categoryId": "50000000",
     "rank": 17,
-    "keyword": "캐시미어코트",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "코트",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -270,11 +270,11 @@
     "categoryName": "Fashion & apparel",
     "categoryId": "50000000",
     "rank": 18,
-    "keyword": "여성패딩조끼",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "롱코트",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -282,11 +282,11 @@
     "categoryName": "Fashion & apparel",
     "categoryId": "50000000",
     "rank": 19,
-    "keyword": "트위드자켓",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "김장조끼",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -294,11 +294,11 @@
     "categoryName": "Fashion & apparel",
     "categoryId": "50000000",
     "rank": 20,
-    "keyword": "니트",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "올리비아로렌",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:10+09:00"
+    "observedAt": "2026-12-21T23:13:00+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -307,10 +307,10 @@
     "categoryId": "50000002",
     "rank": 1,
     "keyword": "ahc아이크림",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -319,10 +319,10 @@
     "categoryId": "50000002",
     "rank": 2,
     "keyword": "핸드크림",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -330,11 +330,11 @@
     "categoryName": "Beauty & cosmetics",
     "categoryId": "50000002",
     "rank": 3,
-    "keyword": "마스크팩",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "세포랩",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -342,11 +342,11 @@
     "categoryName": "Beauty & cosmetics",
     "categoryId": "50000002",
     "rank": 4,
-    "keyword": "세포랩",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "록시땅핸드크림",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -354,11 +354,11 @@
     "categoryName": "Beauty & cosmetics",
     "categoryId": "50000002",
     "rank": 5,
-    "keyword": "마데카크림",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "마스크팩",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -366,11 +366,11 @@
     "categoryName": "Beauty & cosmetics",
     "categoryId": "50000002",
     "rank": 6,
-    "keyword": "록시땅핸드크림",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "마데카크림",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -379,10 +379,10 @@
     "categoryId": "50000002",
     "rank": 7,
     "keyword": "헤라블랙쿠션",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -391,10 +391,10 @@
     "categoryId": "50000002",
     "rank": 8,
     "keyword": "바디워시",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -403,10 +403,10 @@
     "categoryId": "50000002",
     "rank": 9,
     "keyword": "립밤",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -415,10 +415,10 @@
     "categoryId": "50000002",
     "rank": 10,
     "keyword": "바디로션",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -427,10 +427,10 @@
     "categoryId": "50000002",
     "rank": 11,
     "keyword": "도브비누",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -438,11 +438,11 @@
     "categoryName": "Beauty & cosmetics",
     "categoryId": "50000002",
     "rank": 12,
-    "keyword": "샴푸",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "염색약",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -450,11 +450,11 @@
     "categoryName": "Beauty & cosmetics",
     "categoryId": "50000002",
     "rank": 13,
-    "keyword": "아모스컬링에센스",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "에스티로더갈색병",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -462,11 +462,11 @@
     "categoryName": "Beauty & cosmetics",
     "categoryId": "50000002",
     "rank": 14,
-    "keyword": "염색약",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "세포랩에센스",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -474,11 +474,11 @@
     "categoryName": "Beauty & cosmetics",
     "categoryId": "50000002",
     "rank": 15,
-    "keyword": "괄사",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "샴푸",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -486,11 +486,11 @@
     "categoryName": "Beauty & cosmetics",
     "categoryId": "50000002",
     "rank": 16,
-    "keyword": "눈미찌괄사",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "조말론핸드크림",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -498,11 +498,11 @@
     "categoryName": "Beauty & cosmetics",
     "categoryId": "50000002",
     "rank": 17,
-    "keyword": "헤드앤숄더샴푸",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "디올립글로우",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -510,11 +510,11 @@
     "categoryName": "Beauty & cosmetics",
     "categoryId": "50000002",
     "rank": 18,
-    "keyword": "사우나모자",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "헤어에센스",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -522,11 +522,11 @@
     "categoryName": "Beauty & cosmetics",
     "categoryId": "50000002",
     "rank": 19,
-    "keyword": "설화수",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "아모스컬링에센스",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -534,11 +534,11 @@
     "categoryName": "Beauty & cosmetics",
     "categoryId": "50000002",
     "rank": 20,
-    "keyword": "샤넬향수",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "사우나모자",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:14+09:00"
+    "observedAt": "2026-12-21T23:13:03+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -547,10 +547,10 @@
     "categoryId": "50000006",
     "rank": 1,
     "keyword": "과메기",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -559,10 +559,10 @@
     "categoryId": "50000006",
     "rank": 2,
     "keyword": "해각포",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -570,11 +570,11 @@
     "categoryName": "Food & groceries",
     "categoryId": "50000006",
     "rank": 3,
-    "keyword": "젖산마그네슘",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "사과",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -582,11 +582,11 @@
     "categoryName": "Food & groceries",
     "categoryId": "50000006",
     "rank": 4,
-    "keyword": "사과",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "오메가3",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -595,10 +595,10 @@
     "categoryId": "50000006",
     "rank": 5,
     "keyword": "명가삼대떡집",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -606,11 +606,11 @@
     "categoryName": "Food & groceries",
     "categoryId": "50000006",
     "rank": 6,
-    "keyword": "쌀20kg",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "젖산마그네슘",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -618,11 +618,11 @@
     "categoryName": "Food & groceries",
     "categoryId": "50000006",
     "rank": 7,
-    "keyword": "마그네슘",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "귤",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -630,11 +630,11 @@
     "categoryName": "Food & groceries",
     "categoryId": "50000006",
     "rank": 8,
-    "keyword": "귤",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "고구마",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -642,11 +642,11 @@
     "categoryName": "Food & groceries",
     "categoryId": "50000006",
     "rank": 9,
-    "keyword": "오메가3",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "마그네슘",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -654,11 +654,11 @@
     "categoryName": "Food & groceries",
     "categoryId": "50000006",
     "rank": 10,
-    "keyword": "닭가슴살",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "쌀20kg",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -666,11 +666,11 @@
     "categoryName": "Food & groceries",
     "categoryId": "50000006",
     "rank": 11,
-    "keyword": "고구마",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "닭가슴살",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -678,11 +678,11 @@
     "categoryName": "Food & groceries",
     "categoryId": "50000006",
     "rank": 12,
-    "keyword": "답례품",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "딸기",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -691,10 +691,10 @@
     "categoryId": "50000006",
     "rank": 13,
     "keyword": "곱창김",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -702,11 +702,11 @@
     "categoryName": "Food & groceries",
     "categoryId": "50000006",
     "rank": 14,
-    "keyword": "딸기",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "유산균",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -714,11 +714,11 @@
     "categoryName": "Food & groceries",
     "categoryId": "50000006",
     "rank": 15,
-    "keyword": "귤10kg",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "킹크랩",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -727,10 +727,10 @@
     "categoryId": "50000006",
     "rank": 16,
     "keyword": "쌀10kg",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -738,11 +738,11 @@
     "categoryName": "Food & groceries",
     "categoryId": "50000006",
     "rank": 17,
-    "keyword": "홍게",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "귤10kg",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -750,11 +750,11 @@
     "categoryName": "Food & groceries",
     "categoryId": "50000006",
     "rank": 18,
-    "keyword": "병아리콩",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "꼬막",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -762,11 +762,11 @@
     "categoryName": "Food & groceries",
     "categoryId": "50000006",
     "rank": 19,
-    "keyword": "창억떡",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "대게",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "shopping_trend",
@@ -774,11 +774,11 @@
     "categoryName": "Food & groceries",
     "categoryId": "50000006",
     "rank": 20,
-    "keyword": "파라다이스그레인",
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-17",
+    "keyword": "슈톨렌",
+    "periodStart": "2026-12-14",
+    "periodEnd": "2026-12-21",
     "source": "Naver DataLab Shopping Insight",
-    "observedAt": "2026-12-17T08:19:17+09:00"
+    "observedAt": "2026-12-21T23:13:06+09:00"
   },
   {
     "recordType": "keyword_suggestion",
@@ -787,7 +787,7 @@
     "suggestion": "선크림",
     "position": 1,
     "source": "ac.search.naver.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
+    "observedAt": "2026-12-21T23:13:10+09:00"
   },
   {
     "recordType": "keyword_suggestion",
@@ -796,7 +796,7 @@
     "suggestion": "선크림 추천",
     "position": 2,
     "source": "ac.search.naver.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
+    "observedAt": "2026-12-21T23:13:10+09:00"
   },
   {
     "recordType": "keyword_suggestion",
@@ -805,7 +805,7 @@
     "suggestion": "닥터지 선크림",
     "position": 3,
     "source": "ac.search.naver.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
+    "observedAt": "2026-12-21T23:13:10+09:00"
   },
   {
     "recordType": "keyword_suggestion",
@@ -814,7 +814,7 @@
     "suggestion": "톤업 선크림",
     "position": 4,
     "source": "ac.search.naver.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
+    "observedAt": "2026-12-21T23:13:10+09:00"
   },
   {
     "recordType": "keyword_suggestion",
@@ -823,7 +823,7 @@
     "suggestion": "무기자차 선크림",
     "position": 5,
     "source": "ac.search.naver.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
+    "observedAt": "2026-12-21T23:13:10+09:00"
   },
   {
     "recordType": "keyword_suggestion",
@@ -832,7 +832,7 @@
     "suggestion": "상떼선크림",
     "position": 6,
     "source": "ac.search.naver.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
+    "observedAt": "2026-12-21T23:13:10+09:00"
   },
   {
     "recordType": "keyword_suggestion",
@@ -841,7 +841,7 @@
     "suggestion": "달바 선크림",
     "position": 7,
     "source": "ac.search.naver.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
+    "observedAt": "2026-12-21T23:13:10+09:00"
   },
   {
     "recordType": "keyword_suggestion",
@@ -850,25 +850,25 @@
     "suggestion": "구달 선크림",
     "position": 8,
     "source": "ac.search.naver.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
+    "observedAt": "2026-12-21T23:13:10+09:00"
   },
   {
     "recordType": "keyword_suggestion",
     "engine": "naver",
     "seedKeyword": "선크림",
-    "suggestion": "조선미녀 선크림",
+    "suggestion": "셀퓨전씨 선크림",
     "position": 9,
     "source": "ac.search.naver.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
+    "observedAt": "2026-12-21T23:13:10+09:00"
   },
   {
     "recordType": "keyword_suggestion",
     "engine": "naver",
     "seedKeyword": "선크림",
-    "suggestion": "운동용선크림",
+    "suggestion": "px 선크림",
     "position": 10,
     "source": "ac.search.naver.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
+    "observedAt": "2026-12-21T23:13:10+09:00"
   },
   {
     "recordType": "keyword_suggestion",
@@ -877,7 +877,7 @@
     "suggestion": "선크림 추천",
     "position": 1,
     "source": "suggestqueries.google.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
+    "observedAt": "2026-12-21T23:13:11+09:00"
   },
   {
     "recordType": "keyword_suggestion",
@@ -886,7 +886,7 @@
     "suggestion": "선크림",
     "position": 2,
     "source": "suggestqueries.google.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
+    "observedAt": "2026-12-21T23:13:11+09:00"
   },
   {
     "recordType": "keyword_suggestion",
@@ -895,7 +895,7 @@
     "suggestion": "선크림 추천 2026",
     "position": 3,
     "source": "suggestqueries.google.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
+    "observedAt": "2026-12-21T23:13:11+09:00"
   },
   {
     "recordType": "keyword_suggestion",
@@ -904,25 +904,25 @@
     "suggestion": "선크림 바르는 순서",
     "position": 4,
     "source": "suggestqueries.google.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
+    "observedAt": "2026-12-21T23:13:11+09:00"
+  },
+  {
+    "recordType": "keyword_suggestion",
+    "engine": "google",
+    "seedKeyword": "선크림",
+    "suggestion": "선크림 추천 디시",
+    "position": 5,
+    "source": "suggestqueries.google.com",
+    "observedAt": "2026-12-21T23:13:11+09:00"
   },
   {
     "recordType": "keyword_suggestion",
     "engine": "google",
     "seedKeyword": "선크림",
     "suggestion": "선크림 지우는 법",
-    "position": 5,
-    "source": "suggestqueries.google.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
-  },
-  {
-    "recordType": "keyword_suggestion",
-    "engine": "google",
-    "seedKeyword": "선크림",
-    "suggestion": "선크림 바르지마라",
     "position": 6,
     "source": "suggestqueries.google.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
+    "observedAt": "2026-12-21T23:13:11+09:00"
   },
   {
     "recordType": "keyword_suggestion",
@@ -931,7 +931,7 @@
     "suggestion": "선크림 유통기한",
     "position": 7,
     "source": "suggestqueries.google.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
+    "observedAt": "2026-12-21T23:13:11+09:00"
   },
   {
     "recordType": "keyword_suggestion",
@@ -940,7 +940,7 @@
     "suggestion": "선크림 바르고 자면",
     "position": 8,
     "source": "suggestqueries.google.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
+    "observedAt": "2026-12-21T23:13:11+09:00"
   },
   {
     "recordType": "keyword_suggestion",
@@ -949,15 +949,15 @@
     "suggestion": "선크림 중요성",
     "position": 9,
     "source": "suggestqueries.google.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
+    "observedAt": "2026-12-21T23:13:11+09:00"
   },
   {
     "recordType": "keyword_suggestion",
     "engine": "google",
     "seedKeyword": "선크림",
-    "suggestion": "선크림 매일 바르면",
+    "suggestion": "선크림 바르지마라",
     "position": 10,
     "source": "suggestqueries.google.com",
-    "observedAt": "2026-12-17T08:19:22+09:00"
+    "observedAt": "2026-12-21T23:13:11+09:00"
   }
 ]

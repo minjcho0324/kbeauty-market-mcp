@@ -11,7 +11,7 @@
 No login, no browser, no proxy, no account on the source sites. Public pages and public endpoints only.
 
 <!-- AUTO_REFRESH_START -->
-> **Data refresh:** last automated refresh **2026-12-16T23:19:30+00:00** · snapshot **2026-12-17** · margin rows **86** (**15** matched with a global price) · @cosme rows **94** · Korea Pulse rows **85**. See [`data/refresh_status.json`](data/refresh_status.json). Refreshed weekly by GitHub Actions (Mondays 06:00 UTC).
+> **Data refresh:** last automated refresh **2026-12-21T14:13:18+00:00** · snapshot **2026-12-21** · margin rows **94** (**17** matched with a global price) · @cosme rows **97** · Korea Pulse rows **85**. See [`data/refresh_status.json`](data/refresh_status.json). Refreshed weekly by GitHub Actions (Mondays 06:00 UTC).
 <!-- AUTO_REFRESH_END -->
 
 ```
