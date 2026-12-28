@@ -1,43 +1,43 @@
 {
-  "refreshed_at": "2026-12-21T14:13:18+00:00",
+  "refreshed_at": "2026-12-28T15:34:13+00:00",
   "schedule": "Weekly - Mondays 06:00 UTC via GitHub Actions",
-  "snapshot_date": "2026-12-21",
+  "snapshot_date": "2026-12-29",
   "counts": {
     "margin_total": 94,
-    "margin_matched": 17,
+    "margin_matched": 23,
     "margin_top_rows": 15,
-    "cosme_total": 97,
+    "cosme_total": 95,
     "korea_pulse_total": 85
   },
   "actor_runs": [
     {
       "actor": "seoul_data_lab~kbeauty-margin-trend-intel",
-      "runId": "VZ6Z8et65PpeNV9UG",
-      "datasetId": "8ccKf6MIdlRgRJFMu",
+      "runId": "lG7nKrI46iAj4rclG",
+      "datasetId": "2Xhjp22WIeP98WBgO",
       "status": "SUCCEEDED",
-      "startedAt": "2026-12-21T14:10:59.030Z",
-      "finishedAt": "2026-12-21T14:11:48.060Z",
-      "usageTotalUsd": 0.0002109905655913883,
+      "startedAt": "2026-12-28T15:31:51.412Z",
+      "finishedAt": "2026-12-28T15:32:41.293Z",
+      "usageTotalUsd": 0.0020496607125517394,
       "rows": 94
     },
     {
       "actor": "seoul_data_lab~cosme-japan-kbeauty-monitor",
-      "runId": "g5s7eUDWkF6gHNcJD",
-      "datasetId": "qTCZxtMEoXtGDzEbi",
+      "runId": "NY05ushKZTKdKEP5E",
+      "datasetId": "mecbWvQJx0qaDftq6",
       "status": "SUCCEEDED",
-      "startedAt": "2026-12-21T14:11:50.733Z",
-      "finishedAt": "2026-12-21T14:12:48.417Z",
-      "usageTotalUsd": 5e-05,
-      "rows": 97
+      "startedAt": "2026-12-28T15:32:43.986Z",
+      "finishedAt": "2026-12-28T15:33:43.636Z",
+      "usageTotalUsd": 0.0010491462136407695,
+      "rows": 95
     },
     {
       "actor": "seoul_data_lab~korea-pulse-mcp",
-      "runId": "5zcKX0icnowyeL5Le",
-      "datasetId": "h3gf8L86ymwAr4VmT",
+      "runId": "Q9yEpcFHgkbXnXDit",
+      "datasetId": "UrT8eisQfTIwWhuDA",
       "status": "SUCCEEDED",
-      "startedAt": "2026-12-21T14:12:52.716Z",
-      "finishedAt": "2026-12-21T14:13:15.508Z",
-      "usageTotalUsd": 0.0012683599965737928,
+      "startedAt": "2026-12-28T15:33:47.163Z",
+      "finishedAt": "2026-12-28T15:34:10.234Z",
+      "usageTotalUsd": 0.0012724410460028385,
       "rows": 85
     }
   ]
